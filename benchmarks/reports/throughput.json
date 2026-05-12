@@ -1,0 +1,20 @@
+[
+  {
+    "batch_size": 1,
+    "seq_len": 128,
+    "new_tokens": 32,
+    "total_tokens": 32,
+    "elapsed_s": 11.603553771972656,
+    "tps": 2.757775818412901,
+    "prefill_tps": 36.77034424550535
+  },
+  {
+    "batch_size": 1,
+    "seq_len": 512,
+    "new_tokens": 32,
+    "total_tokens": 32,
+    "elapsed_s": 12.09102725982666,
+    "tps": 2.6465906752457986,
+    "prefill_tps": 141.15150267977594
+  }
+]

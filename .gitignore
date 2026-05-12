@@ -1,0 +1,35 @@
+# Models and weights
+models/
+tensorrt/weights/
+tensorrt/weights_smooth/
+tensorrt/weights_modelopt/
+
+# Engine files (large binaries)
+tensorrt/engines/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Build artifacts
+runtime/build/
+*.o
+*.so
+
+# Calibration data
+tensorrt/calibration_data/
+
+# ONNX exports
+tensorrt/onnx_export/
+
+# IDE
+.vscode/
+.idea/
+
+# Logs
+*.log
+
+# Temporary files
+/tmp/
+tmp/

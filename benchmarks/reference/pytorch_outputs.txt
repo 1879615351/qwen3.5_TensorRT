@@ -1,0 +1,62 @@
+=== Prompt: Once upon a time, in a land far away, ===
+Input length: 11 tokens
+New tokens: 128
+Time: 62.948s, TPS: 2.0
+Output:
+Once upon a time, in a land far away, there!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+
+=== Prompt: The capital of France is ===
+Input length: 5 tokens
+New tokens: 128
+Time: 45.637s, TPS: 2.8
+Output:
+The capital of France is situated in the!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+
+=== Prompt: Write a short story about a robot learning to paint. ===
+Input length: 11 tokens
+New tokens: 128
+Time: 47.536s, TPS: 2.7
+Output:
+Write a short story about a robot learning to paint.
+!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+
+=== Prompt: Explain the theory of relativity in simple terms. ===
+Input length: 11 tokens
+New tokens: 128
+Time: 49.149s, TPS: 2.6
+Output:
+Explain the theory of relativity in simple terms.
+
+!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+
+=== Prompt: def fibonacci(n): ===
+Input length: 4 tokens
+New tokens: 128
+Time: 44.593s, TPS: 2.9
+Output:
+def fibonacci(n):
+!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+
+=== Prompt: The key difference between DNA and RNA is ===
+Input length: 8 tokens
+New tokens: 128
+Time: 44.062s, TPS: 2.9
+Output:
+The key difference between DNA and RNA is that DNA.
+
+!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+
+=== Prompt: In 2024, the global AI industry ===
+Input length: 11 tokens
+New tokens: 128
+Time: 43.956s, TPS: 2.9
+Output:
+In 2024, the global AI industry is!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+
+=== Prompt: Quantum computing works by ===
+Input length: 5 tokens
+New tokens: 128
+Time: 43.330s, TPS: 3.0
+Output:
+Quantum computing works by exploiting two fundamental!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+

@@ -1,0 +1,7 @@
+Write a short story about a robot learning to paint.
+Explain the theory of relativity in simple terms.
+#include <iostream>
+int main() {
+    std::cout << "Hello, World!" << std::endl;
+    return 0;
+}

@@ -1,0 +1,70 @@
+{
+  "pytorch_fp16": {
+    "backend": "PyTorch FP16",
+    "num_runs": 5,
+    "avg_tps": 2.8061974687388895,
+    "std_tps": 0.08669317205438282,
+    "p50_tps": 2.8205223858955186,
+    "p95_tps": 2.9060385223960843,
+    "avg_elapsed_s": 11.414414167404175,
+    "avg_vram_mb": 6976.6,
+    "results": [
+      {
+        "run": 0,
+        "prompt": "Once upon a time,",
+        "input_len": 5,
+        "new_tokens": 32,
+        "elapsed_s": 11.226500034332275,
+        "tps": 2.8503986017137426,
+        "vram_mb": 6889.0,
+        "gpu_util": 59.0
+      },
+      {
+        "run": 0,
+        "prompt": "The capital of France is",
+        "input_len": 5,
+        "new_tokens": 32,
+        "elapsed_s": 11.503064155578613,
+        "tps": 2.7818674717623857,
+        "vram_mb": 6923.0,
+        "gpu_util": 65.0
+      },
+      {
+        "run": 0,
+        "prompt": "def fibonacci(n):",
+        "input_len": 4,
+        "new_tokens": 32,
+        "elapsed_s": 10.959097385406494,
+        "tps": 2.91994850256667,
+        "vram_mb": 6959.0,
+        "gpu_util": 58.0
+      },
+      {
+        "run": 0,
+        "prompt": "Explain quantum computing in simple terms.",
+        "input_len": 8,
+        "new_tokens": 32,
+        "elapsed_s": 12.03799319267273,
+        "tps": 2.658250381756132,
+        "vram_mb": 7001.0,
+        "gpu_util": 61.0
+      },
+      {
+        "run": 0,
+        "prompt": "#include <iostream>\nint main() {",
+        "input_len": 9,
+        "new_tokens": 32,
+        "elapsed_s": 11.345416069030762,
+        "tps": 2.8205223858955186,
+        "vram_mb": 7111.0,
+        "gpu_util": 59.0
+      }
+    ]
+  },
+  "tensorrt_w8a8": {
+    "backend": "TensorRT W8A8",
+    "avg_tps": 0,
+    "avg_vram_mb": 0,
+    "results": []
+  }
+}

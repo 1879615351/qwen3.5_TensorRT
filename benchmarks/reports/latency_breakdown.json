@@ -1,0 +1,45 @@
+{
+  "prefill": {
+    "results": [
+      {
+        "prompt": "Once upon a time,",
+        "input_len": 5,
+        "prefill_ms": 374.0253448486328,
+        "prefill_tps": 13.368078043009326
+      },
+      {
+        "prompt": "The capital of France is Paris. France is a countr",
+        "input_len": 13,
+        "prefill_ms": 376.6050338745117,
+        "prefill_tps": 34.51892255994571
+      },
+      {
+        "prompt": "def fibonacci(n):\n    if n <= 1:\n        return n\n",
+        "input_len": 30,
+        "prefill_ms": 373.3525276184082,
+        "prefill_tps": 80.35301164657454
+      }
+    ],
+    "avg_prefill_ms": 374.6609687805176
+  },
+  "decode": {
+    "num_tokens": 50,
+    "context_len": 128,
+    "avg_ms_per_token": 355.1246452331543,
+    "p50_ms": 337.022066116333,
+    "p95_ms": 368.4933543205261,
+    "tps": 2.8159127039562626,
+    "per_token_ms": [
+      369.2779541015625,
+      352.5223731994629,
+      331.1724662780762,
+      337.7246856689453,
+      357.8653335571289,
+      360.4311943054199,
+      345.9901809692383,
+      360.0592613220215,
+      339.86759185791016,
+      340.05045890808105
+    ]
+  }
+}
